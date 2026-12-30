@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | BrightPath Digital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Bright<span>Path</span> Digital</a>
+      <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Services</h1>
+      <p>Clear, focused digital marketing services designed for small and growing businesses without unnecessary complexity.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cards-2">
+        <div class="card">
+          <span class="card-number">SERVICE 01</span>
+          <h3>Search Engine Optimization (SEO)</h3>
+          <p>We optimize your website and Google Business listing so customers searching for your services find you first.</p>
+          <button class="detail-btn" onclick="toggleDetails('seoDetails', this)">View Details</button>
+          <div class="service-details" id="seoDetails">
+            <ul class="simple-list">
+              <li>Keyword research for local and city-wide searches</li>
+              <li>On-page title, heading, and description updates</li>
+              <li>Google Business profile setup and review guidance</li>
+              <li>Simple monthly ranking and traffic summary</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-number">SERVICE 02</span>
+          <h3>Social Media Management</h3>
+          <p>Consistent and engaging posts for Instagram and Facebook that keep your business visible to local customers.</p>
+          <button class="detail-btn" onclick="toggleDetails('socialDetails', this)">View Details</button>
+          <div class="service-details" id="socialDetails">
+            <ul class="simple-list">
+              <li>Monthly content calendar planned in advance</li>
+              <li>Clean post graphics and short video ideas</li>
+              <li>Caption writing with relevant local hashtags</li>
+              <li>Comment and direct message monitoring support</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-number">SERVICE 03</span>
+          <h3>Website Design &amp; UI</h3>
+          <p>User-friendly, mobile-responsive websites that organize your information cleanly and make contacting you effortless.</p>
+          <button class="detail-btn" onclick="toggleDetails('webDetails', this)">View Details</button>
+          <div class="service-details" id="webDetails">
+            <ul class="simple-list">
+              <li>Clear navigation for services, projects, and contact</li>
+              <li>Mobile and tablet responsive layouts</li>
+              <li>Fast loading pages with clean readable typography</li>
+              <li>Working inquiry forms with validation</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-number">SERVICE 04</span>
+          <h3>Paid Online Ads (Google &amp; Meta)</h3>
+          <p>Targeted advertising campaigns built around a realistic budget to generate real phone calls and inquiries.</p>
+          <button class="detail-btn" onclick="toggleDetails('adsDetails', this)">View Details</button>
+          <div class="service-details" id="adsDetails">
+            <ul class="simple-list">
+              <li>Local area and audience targeting</li>
+              <li>Clear ad copy and offer banners</li>
+              <li>Daily budget tracking to prevent wasted spend</li>
+              <li>End-of-month cost per lead report</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-number">SERVICE 05</span>
+          <h3>Content Writing</h3>
+          <p>Plain, helpful website copy, service descriptions, and blog posts written for real customers instead of search robots.</p>
+          <button class="detail-btn" onclick="toggleDetails('contentDetails', this)">View Details</button>
+          <div class="service-details" id="contentDetails">
+            <ul class="simple-list">
+              <li>Homepage and service page text writing</li>
+              <li>Educational blog articles for customer questions</li>
+              <li>Product descriptions for catalogs and stores</li>
+              <li>Email newsletter drafting</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-number">SERVICE 06</span>
+          <h3>Brand &amp; Visual Setup</h3>
+          <p>Cohesive colors, fonts, flyers, and social templates so your business looks trustworthy both online and offline.</p>
+          <button class="detail-btn" onclick="toggleDetails('brandDetails', this)">View Details</button>
+          <div class="service-details" id="brandDetails">
+            <ul class="simple-list">
+              <li>Simple logo refresh and color palette guide</li>
+              <li>Social media banner and profile setup</li>
+              <li>Business cards and promotional flyer layouts</li>
+              <li>Consistent style across website and print</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h2>Not sure which service fits your budget?</h2>
+          <p>Tell us about your business goals and we will recommend a simple starting package.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Request a Call Back</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>BrightPath Digital</h3>
+          <p>A practical digital marketing company helping businesses reach more customers through clear websites, local SEO, social media, and online advertising.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <p>204, West High Court Road, Dharampeth, Nagpur - 440010</p>
+          <p>Phone: +91 712 254 8920</p>
+          <p>Email: hello@brightpathdigital.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BrightPath Digital. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

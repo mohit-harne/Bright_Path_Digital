@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#f3f1eb"/>
+  <rect x="44" y="42" width="552" height="336" rx="8" fill="#ffffff" stroke="#d9d5cb" stroke-width="2"/>
+  <rect x="44" y="42" width="552" height="38" rx="8" fill="#1c2c4c"/>
+  <rect x="44" y="64" width="552" height="16" fill="#1c2c4c"/>
+  <circle cx="70" cy="61" r="6" fill="#d4522a"/>
+  <circle cx="90" cy="61" r="6" fill="#e6b655"/>
+  <circle cx="110" cy="61" r="6" fill="#5b9a6f"/>
+  <rect x="136" y="54" width="220" height="14" rx="3" fill="#2f436b"/>
+  <text x="74" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1c2c4c">Monthly Campaign Summary</text>
+  <text x="74" y="134" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6b6b6b">Website visits and customer leads</text>
+  <rect x="74" y="156" width="144" height="72" rx="6" fill="#f9f8f4" stroke="#e2dfd7" stroke-width="1.5"/>
+  <text x="88" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666666">Search Traffic</text>
+  <text x="88" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1c2c4c">+68%</text>
+  <rect x="236" y="156" width="144" height="72" rx="6" fill="#f9f8f4" stroke="#e2dfd7" stroke-width="1.5"/>
+  <text x="250" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666666">New Inquiries</text>
+  <text x="250" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#d4522a">142</text>
+  <rect x="398" y="156" width="166" height="72" rx="6" fill="#f9f8f4" stroke="#e2dfd7" stroke-width="1.5"/>
+  <text x="412" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#666666">Ad Return</text>
+  <text x="412" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#2f6b3c">3.4x</text>
+  <rect x="74" y="246" width="490" height="106" rx="6" fill="#f9f8f4" stroke="#e2dfd7" stroke-width="1.5"/>
+  <line x1="98" y1="330" x2="540" y2="330" stroke="#cfcbc1" stroke-width="1.5"/>
+  <rect x="114" y="302" width="38" height="28" rx="3" fill="#b7c3d9"/>
+  <rect x="174" y="288" width="38" height="42" rx="3" fill="#8ea1c4"/>
+  <rect x="234" y="294" width="38" height="36" rx="3" fill="#8ea1c4"/>
+  <rect x="294" y="274" width="38" height="56" rx="3" fill="#1c2c4c"/>
+  <rect x="354" y="266" width="38" height="64" rx="3" fill="#1c2c4c"/>
+  <rect x="414" y="258" width="38" height="72" rx="3" fill="#d4522a"/>
+  <rect x="474" y="252" width="38" height="78" rx="3" fill="#2f6b3c"/>
+  <text x="122" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666666">Apr</text>
+  <text x="182" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666666">May</text>
+  <text x="242" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666666">Jun</text>
+  <text x="303" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666666">Jul</text>
+  <text x="361" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666666">Aug</text>
+  <text x="421" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666666">Sep</text>
+  <text x="481" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#666666">Oct</text>
+</svg>

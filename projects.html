@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | BrightPath Digital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Bright<span>Path</span> Digital</a>
+      <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Projects</h1>
+      <p>Browse our previous client work across SEO, social media, website design, and paid advertising.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProjects('all', this)">All Projects</button>
+        <button class="filter-btn" onclick="filterProjects('seo', this)">SEO</button>
+        <button class="filter-btn" onclick="filterProjects('social', this)">Social Media</button>
+        <button class="filter-btn" onclick="filterProjects('web', this)">Web Design</button>
+        <button class="filter-btn" onclick="filterProjects('ads', this)">Paid Ads</button>
+      </div>
+
+      <div class="cards-3">
+        <div class="project-card" data-category="seo">
+          <img src="images/project-dental.svg" alt="City Dental Care SEO project">
+          <div class="project-body">
+            <span class="project-tag">SEO</span>
+            <h3>City Dental Care</h3>
+            <p>Improved Google Maps ranking, service page titles, and clinic timing information for local patients.</p>
+            <p class="project-result">Calls grew from 24 to 68 per month</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="social">
+          <img src="images/project-bakery.svg" alt="Oven Fresh Bakery social media project">
+          <div class="project-body">
+            <span class="project-tag">Social Media</span>
+            <h3>Oven Fresh Bakery</h3>
+            <p>Planned weekly Instagram posts, festival cake specials, and story updates to build neighborhood awareness.</p>
+            <p class="project-result">18,400+ local views per month</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <img src="images/project-boutique.svg" alt="Cotton Lane Boutique website design project">
+          <div class="project-body">
+            <span class="project-tag">Web Design</span>
+            <h3>Cotton Lane Boutique</h3>
+            <p>Designed a neat mobile-friendly catalog website with easy category browsing and quick contact buttons.</p>
+            <p class="project-result">Load time reduced under 2 seconds</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="ads">
+          <img src="images/project-gym.svg" alt="Peak Fitness Club paid ads project">
+          <div class="project-body">
+            <span class="project-tag">Paid Ads</span>
+            <h3>Peak Fitness Club</h3>
+            <p>Ran location-targeted Facebook and Instagram trial pass ads focused on working adults within 5 km.</p>
+            <p class="project-result">42 new annual memberships in 60 days</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="web">
+          <img src="images/project-education.svg" alt="Apex Study Center lead website project">
+          <div class="project-body">
+            <span class="project-tag">Web Design</span>
+            <h3>Apex Study Center</h3>
+            <p>Rebuilt their outdated site into a clear course directory with a working demo-class booking form.</p>
+            <p class="project-result">2.5x increase in admission inquiries</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="social">
+          <img src="images/project-interiors.svg" alt="GreenLeaf Interiors content and social project">
+          <div class="project-body">
+            <span class="project-tag">Social Media</span>
+            <h3>GreenLeaf Interiors</h3>
+            <p>Produced before-and-after project reels and short home-design tips to showcase finished apartments.</p>
+            <p class="project-result">31 direct consultation requests</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <h2>Want results like these for your business?</h2>
+          <p>Reach out and we can share how a similar plan would look for your store or service.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>BrightPath Digital</h3>
+          <p>A practical digital marketing company helping businesses reach more customers through clear websites, local SEO, social media, and online advertising.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <p>204, West High Court Road, Dharampeth, Nagpur - 440010</p>
+          <p>Phone: +91 712 254 8920</p>
+          <p>Email: hello@brightpathdigital.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BrightPath Digital. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
